@@ -1,0 +1,31 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@drawable/bg_soft_gradient"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical">
+
+
+    <ImageView
+        android:id="@+id/logoHome"
+        android:layout_width="280dp"
+        android:layout_height="360dp"
+        android:src="@drawable/logo2"
+        android:alpha="1"/>
+
+    <TextView
+        android:id="@+id/textHome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Seja Bem-Vindo ao"
+        android:textColor="#222222"/>
+
+    <ImageView
+        android:id="@+id/imgNomeApp"
+        android:layout_width="229dp"
+        android:layout_height="90dp"
+        android:src="@drawable/nomeapp"
+        android:alpha="1"/>
+
+</LinearLayout>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="@drawable/bg_pestcontrolx">
+
+    <ImageView
+        android:layout_width="170dp"
+        android:layout_height="170dp"
+        android:src="@drawable/logo2"
+        android:layout_marginBottom="10dp"/>
+
+    <ImageView
+        android:layout_width="180dp"
+        android:layout_height="90dp"
+        android:src="@drawable/nomeapp"
+        android:layout_marginBottom="40dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Olá! Seja Bem-Vindo."
+        android:textColor="#1c1c1c"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=" Escolha o Tipo de Acesso: "
+        android:layout_marginTop="15dp"
+        android:textColor="#121212"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="30dp" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnCliente"
+        android:layout_width="match_parent"
+        android:layout_height="49dp"
+        android:text="Sou Cliente"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:background="@drawable/bg_gradient"
+        android:backgroundTint="#1c1c1c"
+        android:textColor="#FFFFFF"
+        android:elevation="4dp"
+        android:layout_marginBottom="17dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnFuncionario"
+        android:layout_width="match_parent"
+        android:layout_height="49dp"
+        android:text="Sou Técnico"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:background="@drawable/bg_gradient"
+        android:backgroundTint="#1C1C1C"
+        android:textColor="#FFFFFF"
+        android:elevation="4dp"
+        android:layout_marginBottom="20dp"/>
+
+    <EditText
+        android:id="@+id/inputCnpj"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Digite o CNPJ"
+        android:inputType="number"
+        android:visibility="gone"
+        android:background="@drawable/bg_gradient"
+        android:paddingStart="20dp"
+        android:textColor="#121212"
+        android:textColorHint="#757575"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="PestControlX © 2026"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp" />
+
+</LinearLayout>
